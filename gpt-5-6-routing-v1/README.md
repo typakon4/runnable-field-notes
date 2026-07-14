@@ -6,7 +6,7 @@
 
 This pack helps you adapt a model-routing policy for work that moves through an agent, a coding environment, and a durable project record.
 
-It accompanies the article **“Stop Defaulting to Sol.”**
+It accompanies the article **“Stop Defaulting to Sol.”** https://x.com/typakon4/status/2077158316501848168
 
 ## The operating idea
 
